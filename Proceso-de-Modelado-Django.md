@@ -89,6 +89,6 @@ python manage.py createsuperuser
 python manage.py runserver  
 ```
 ###### Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
-Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
-La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
-captura 1 base de datos
+###### Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
+###### La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
+###### captura 1 base de datos
