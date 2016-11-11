@@ -56,9 +56,39 @@ python manage.py inspectdb > mimodelo.py
 python manage.py migrate
 ```
 ### 7.- Creamos la aplicación
-
 ```python
 python manage.py startapp autos
 ```
 ### 7.- Creamos el modelado de la aplicación
+
 #### Esto lo realizamos pasando el modelado de que encontramos en mimodelo.py a models.py
+
+6. agregar la app en el settings.py  del poryecto en la parte de INSTALLED_APPS = ( ponemos nombre de nuestra aplicacion 'autos' 
+```python
+INSTALLED_APPS = (
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'autos', 
+)
+```
+### 8.- Realizamos la actualización de la migración
+```python
+python manage.py makemigrations autos 
+```
+### 8.- Procedemos ha realizar las pruebas del shell
+### 9.- Creamos el usuario y contraeña para ingresar a la aplicación que hemos hecho con modelado
+```python
+python manage.py createsuperuser 
+```
+### 10.- corremos la aplicacion y vamos a abrir el enlace
+```python
+python manage.py runserver  
+```
+###### Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
+Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
+La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
+captura 1 base de datos
