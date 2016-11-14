@@ -1,4 +1,5 @@
 # Proceso de Modelado de Django
+
 ## Técnologias a usar
 * Python
 * Django
@@ -10,13 +11,16 @@
 sudo apt-get update
 psql
 ```
+![](https://github.com/Jecenia/Practica_Django/blob/master/Ingreso%20a%20postgres.PNG)
+
 ### 2.- Creamos la base de Datos
 
 ```python
 create database base_practica with owner=postgres;
 ```
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/crear%20base.PNG)
 ### 3.- Procedemos a copiar el sql a la base
-##### 3.1.-  Nod dirigimos a la dirección donde tenemos nuestro sql (Documentos) 
+##### 3.1.-  Nos dirigimos a la dirección donde tenemos nuestro sql (Documentos) 
 ```python
 cd Documentos
 psql -U postgres -W -h localhost transito_ec < base-respaldo.sql
@@ -26,12 +30,14 @@ psql -U postgres -W -h localhost transito_ec < base-respaldo.sql
 ```python
 source /home/jecenia/misentornos/entorno1/bin/activate
 ```
+https://github.com/Jecenia/Practica_Django/blob/master/entorno.PNG
 #### Una vez activado el entorno procedemos a:
 ### 4.- Creamos el proyecto en Django
 
 ```python
 django-admin.py startproject miproyecto   (creamos proyecto en DJango) 
 ```
+https://github.com/Jecenia/Practica_Django/blob/master/crear%20proyecto.PNG
 ##### Luego vamos a ir dentro dle proyecto 
 ### 4.- Configuramos la base
 
@@ -40,12 +46,13 @@ django-admin.py startproject miproyecto   (creamos proyecto en DJango)
         'ENGINE': 'django.db.backends.postgresql_psycopg2',  // linea  para postgres
         'NAME': 'transito_ec', / nombre base
 	'USER':'postgres',           / nombre usuario base
-	'PASSWORD':'postgres',   /contraseña  base
+	'PASSWORD':'******',   /contraseña  base
 	'HOST':'127.0.0.1',   
 	'PORT':'5432',
     } 
 ```
 #### Esta modificanción se la realiza en el admin.py del proyecto
+
 ### 5.- Generamos el modelo d ela base de datos
 
 ```python
