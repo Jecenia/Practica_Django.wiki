@@ -30,15 +30,15 @@ psql -U postgres -W -h localhost transito_ec < base-respaldo.sql
 ```python
 source /home/jecenia/misentornos/entorno1/bin/activate
 ```
-https://github.com/Jecenia/Practica_Django/blob/master/entorno.PNG
+![] (https://github.com/Jecenia/Practica_Django/blob/master/entorno.PNG)
 #### Una vez activado el entorno procedemos a:
 ### 4.- Creamos el proyecto en Django
 
 ```python
 django-admin.py startproject miproyecto   (creamos proyecto en DJango) 
 ```
-https://github.com/Jecenia/Practica_Django/blob/master/crear%20proyecto.PNG
-##### Luego vamos a ir dentro dle proyecto 
+![] (https://github.com/Jecenia/Practica_Django/blob/master/crear%20proyecto.PNG)
+##### Luego vamos a ir dentro al proyecto 
 ### 4.- Configuramos la base
 
 ```python
@@ -51,23 +51,28 @@ https://github.com/Jecenia/Practica_Django/blob/master/crear%20proyecto.PNG
 	'PORT':'5432',
     } 
 ```
-#### Esta modificanción se la realiza en el admin.py del proyecto
+#### Esta modificación se la realiza en el admin.py del proyecto
 
-### 5.- Generamos el modelo d ela base de datos
+### 5.- Generamos el modelo de la base de datos
 
 ```python
 python manage.py inspectdb > mimodelo.py
 ```
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/inspectdb.PNG)
 #### El inspectdb es una herramienta de Django que genera el código dle modelo leyendo las tablas de la base. 
+#### Luego de ejecutar la siguiente sentencia nos creara el siguiente archivo.
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/mimodelo.PNG)
 ### 6.- Procedemos a migrar la base de datos
 
 ```python
 python manage.py migrate
 ```
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/migracion.PNG)
 ### 7.- Creamos la aplicación
 ```python
 python manage.py startapp autos
 ```
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/crear%20la%20aplicaci%C3%B3n.PNG)
 ### 7.- Creamos el modelado de la aplicación
 
 #### Esto lo realizamos pasando el modelado de que encontramos en mimodelo.py a models.py
@@ -84,10 +89,12 @@ INSTALLED_APPS = (
     'autos', 
 )
 ```
+![](https://github.com/Jecenia/Practica_Django/blob/master/Agregar%20app.png)
 ### 8.- Realizamos la actualización de la migración
 ```python
 python manage.py makemigrations autos 
 ```
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/makemigracion.PNG)
 ### 8.- Procedemos ha realizar las pruebas del shell
 ### 9.- Creamos el usuario y contraeña para ingresar a la aplicación que hemos hecho con modelado
 ```python
@@ -97,7 +104,8 @@ python manage.py createsuperuser
 ```python
 python manage.py runserver  
 ```
-###### Nota: Se debe tomanr en cuenta que debe ser creado dentro de un entorno virtual  
+![](https://raw.githubusercontent.com/Jecenia/Practica_Django/master/runserver.PNG)
+###### Nota: Se debe tomar en cuenta que debe ser creado dentro de un entorno virtual  
 ###### Una vez creado el proyecto los comandos deben  ejecutarse dentro  del mismo
 ###### La base de datos debe ser creada previamente o si ya la tiene  verificar ninguna relación anterior
 ###### captura 1 base de datos
