@@ -44,12 +44,14 @@ django-admin.py startproject miproyecto   (creamos proyecto en DJango)
 	'HOST':'127.0.0.1',   
 	'PORT':'5432',
     } 
+```
 #### Esta modificanción se la realiza en el admin.py del proyecto
 ### 5.- Generamos el modelo d ela base de datos
 
 ```python
 python manage.py inspectdb > mimodelo.py
 ```
+#### El inspectdb es una herramienta de Django que genera el código dle modelo leyendo las tablas de la base. 
 ### 6.- Procedemos a migrar la base de datos
 
 ```python
